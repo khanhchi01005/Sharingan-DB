@@ -4,8 +4,8 @@ import (
 	"os"
 	"testing"
 
-	"github.com/spaghetti-lover/sharingan-db/internal/bptree"
-	"github.com/spaghetti-lover/sharingan-db/internal/storage"
+	"github.com/khanhchi01005/LevelDB/internal/bptree"
+	"github.com/khanhchi01005/LevelDB/internal/storage"
 )
 
 func TestSQLIntegration(t *testing.T) {

@@ -1,4 +1,4 @@
-#  Sharingan DB
+#  LevelDB
 
 A **embedded key-value database** built from scratch in Go, featuring a B+ Tree index, Write-Ahead Logging (WAL), buffer pool management, and an interactive SQL shell. 
 
@@ -8,7 +8,7 @@ A **embedded key-value database** built from scratch in Go, featuring a B+ Tree 
 
 ##  Project Overview
 
-**Sharingan DB** is a pedagogical database implementation that demonstrates core database systems concepts:
+**LevelDB** is a pedagogical database implementation that demonstrates core database systems concepts:
 
 -  B+ Tree Indexing
 -  Write-Ahead Logging (WAL)
@@ -256,7 +256,7 @@ Page Structure (4KB = 4096 bytes)
 **File Layout:**
 
 ```
-sharingan.db:
+leveldb.db:
 ┌────────┬────────┬────────┬────────┬─────────┐
 │ Page 0 │ Page 1 │ Page 2 │ Page 3 │   ...   │
 │ Meta   │  Root  │ Leaf 1 │ Leaf 2 │         │
@@ -272,8 +272,8 @@ sharingan.db:
 
 ```bash
 # Clone repository
-git clone https://github.com/yourusername/sharingan-db.git
-cd sharingan-db
+git clone https://github.com/khanhchi01005/LevelDB
+cd LevelDB
 
 # Build
 make build
@@ -285,7 +285,7 @@ make repl
 ### Basic Usage
 
 ```bash
-Sharingan DB - Interactive Shell
+LevelDB - Interactive Shell
 Type 'help' for commands, 'exit' to quit
 
 db> INSERT INTO kv VALUES (1, 'Naruto');
@@ -295,7 +295,6 @@ db> INSERT INTO kv VALUES (2, 'Sasuke');
 OK
 
 db> SELECT * FROM kv WHERE key = 1;
-1 | Naruto
 
 db> .stats
 Database Statistics:
@@ -466,8 +465,8 @@ SELECT * FROM kv WHERE key = 100;
 
 ```go
 import (
-    "github.com/yourusername/sharingan-db/internal/bptree"
-    "github.com/yourusername/sharingan-db/internal/storage"
+    "github.com/khanhchi01005/LevelDB.git/internal/bptree"
+    "github.com/khanhchi01005/LevelDB.git/internal/storage"
 )
 
 // Create database

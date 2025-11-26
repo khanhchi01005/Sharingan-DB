@@ -6,8 +6,8 @@ import (
 	"io"
 	"os"
 
-	"github.com/spaghetti-lover/sharingan-db/internal/storage"
-	"github.com/spaghetti-lover/sharingan-db/internal/wal"
+	"github.com/khanhchi01005/LevelDB/internal/storage"
+	"github.com/khanhchi01005/LevelDB/internal/wal"
 )
 
 // BPTree represents a B+ Tree index

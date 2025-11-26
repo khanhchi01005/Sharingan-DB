@@ -6,9 +6,9 @@ import (
 	"os"
 	"strings"
 
-	"github.com/spaghetti-lover/sharingan-db/internal/bptree"
-	"github.com/spaghetti-lover/sharingan-db/internal/sql"
-	"github.com/spaghetti-lover/sharingan-db/internal/storage"
+	"github.com/khanhchi01005/LevelDB/internal/bptree"
+	"github.com/khanhchi01005/LevelDB/internal/sql"
+	"github.com/khanhchi01005/LevelDB/internal/storage"
 )
 
 const (

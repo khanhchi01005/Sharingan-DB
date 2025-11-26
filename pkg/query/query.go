@@ -5,8 +5,8 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/spaghetti-lover/sharingan-db/internal/bptree"
-	"github.com/spaghetti-lover/sharingan-db/internal/sql"
+	"github.com/khanhchi01005/LevelDB/internal/bptree"
+	"github.com/khanhchi01005/LevelDB/internal/sql"
 )
 
 // Query represents a SQL-like query

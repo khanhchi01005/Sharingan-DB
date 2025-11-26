@@ -2,13 +2,13 @@
 
 # Build the REPL
 build:
-		@echo "🔨 Building Sharingan DB REPL..."
-		@go build -o bin/sharingan-db cmd/repl/main.go
-		@echo "✅ Build complete: bin/sharingan-db"
+		@echo "🔨 Building LevelDB REPL..."
+		@go build -o bin/LevelDB cmd/repl/main.go
+		@echo "✅ Build complete: bin/Level"
 
 # Run the REPL
 repl: build
-		@./bin/sharingan-db
+		@./bin/LevelDB
 # Run tests
 test:
 		@echo "🧪 Running tests..."
@@ -20,20 +20,20 @@ bench:
 # Clean build artifacts and database files
 clean:
 		@echo "🧹 Cleaning..."
-		@rm -f bin/sharingan-db
-		@rm -f sharingan.db sharingan.wal sharingan.wal.meta
+		@rm -f bin/LevelDB
+		@rm -f LevelDB.db LevelDB.wal LevelDB.wal.meta
 		@rm -f test_*.db test_*.wal bench_*.db bench_*.wal
 		@echo "✅ Clean complete"
 
 # Install as system command (optional)
 install: build
 		@echo "📦 Installing to /usr/local/bin..."
-		@sudo cp bin/sharingan-db /usr/local/bin/
-		@echo "✅ Installed! Run with: sharingan-db"
+		@sudo cp bin/LevelDB /usr/local/bin/
+		@echo "✅ Installed! Run with: LevelDB"
 
 # Show help
 help:
-		@echo "Sharingan DB - Build Commands"
+		@echo "LevelDB - Build Commands"
 		@echo ""
 		@echo "Available targets:"
 		@echo "  make build   - Build the REPL binary"

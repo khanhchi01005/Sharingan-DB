@@ -5,7 +5,7 @@ import (
 	"os"
 	"testing"
 
-	"github.com/spaghetti-lover/sharingan-db/internal/storage"
+	"github.com/khanhchi01005/LevelDB/internal/storage"
 )
 
 func TestBPTreeInsertAndSearch(t *testing.T) {

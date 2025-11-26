@@ -1,6 +1,6 @@
 #!/bin/bash
 
-echo "🔥 Sharingan DB - Comprehensive Benchmark Suite"
+echo "🔥  LevelDB - Comprehensive Benchmark Suite"
 echo "================================================"
 echo ""
 

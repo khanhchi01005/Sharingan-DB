@@ -6,8 +6,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/spaghetti-lover/sharingan-db/internal/bptree"
-	"github.com/spaghetti-lover/sharingan-db/internal/storage"
+	"github.com/khanhchi01005/LevelDB/internal/bptree"
+	"github.com/khanhchi01005/LevelDB/internal/storage"
 )
 
 func TestParseQuery(t *testing.T) {

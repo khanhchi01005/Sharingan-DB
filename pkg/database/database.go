@@ -1,9 +1,9 @@
 package database
 
 import (
-	"github.com/spaghetti-lover/sharingan-db/internal/bptree"
-	"github.com/spaghetti-lover/sharingan-db/internal/storage"
-	"github.com/spaghetti-lover/sharingan-db/pkg/query"
+	"github.com/khanhchi01005/LevelDB/internal/bptree"
+	"github.com/khanhchi01005/LevelDB/internal/storage"
+	"github.com/khanhchi01005/LevelDB/pkg/query"
 )
 
 type Database struct {
